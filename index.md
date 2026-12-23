@@ -16,7 +16,7 @@ and include your watch model and watchOS version.
 
 - Turn the Digital Crown, or press and hold the screen, to wind up. Tap when the ring lines up.
 - Your first prize can only be kept. After that you choose KEEP or LET GO.
-- Prizes you keep earn Rizz while you're away. Tap them in Storage to collect.
+- Prizes you keep earn cash while you're away. Tap them in Storage to collect it.
 - Arm Day is a 15-minute workout. Tap to speed it up, then claim it for more Yeet Power.
 - Your game is saved only on your watch. Deleting the app deletes your progress.
 

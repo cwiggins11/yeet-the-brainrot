@@ -13,7 +13,7 @@ personal information.
   no tracking. It never asks for your name, email, location, health data or contacts.
 - **No network use.** The app does not connect to the internet. Nothing you do in the game leaves
   your watch.
-- **On-device game save.** Your game progress (the creatures you've collected, Rizz and Yeet
+- **On-device game save.** Your game progress (the creatures you've collected, cash and Yeet
   Power) is saved only on your watch, inside the app's own storage. Deleting the app deletes it.
 - **Children.** The game is made for kids and families. Because it collects nothing, there is no
   personal information from children to collect, use or share.
